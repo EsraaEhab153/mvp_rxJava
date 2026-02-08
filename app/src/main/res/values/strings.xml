@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MVPDemo</string>
+    <string name="get_all_products">Get all products</string>
+    <string name="get_fav_products">Get favorite products</string>
+    <string name="exit">exit</string>
+    <string name="empty">empty</string>
+    <string name="delete_product">Delete product</string>
+    <string name="add_to_favorite">Add to favorite</string>
+</resources>
